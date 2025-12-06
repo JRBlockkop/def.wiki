@@ -1,5 +1,3 @@
-# Quick Setup
-
 Run the install commands
 
 ```bash
